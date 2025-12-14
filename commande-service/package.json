@@ -1,0 +1,15 @@
+{
+  "name": "commande-service",
+  "version": "1.0.0",
+  "description": "Microservice de gestion des commandes et du panier",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.8",
+    "express": "^4.19.2",
+    "morgan": "^1.10.0",
+    "uuid": "^9.0.1"
+  }
+}
